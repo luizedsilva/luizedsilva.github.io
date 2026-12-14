@@ -1,0 +1,17 @@
+---
+title: "Publicações"
+---
+
+A lista completa e atualizada das publicações está no currículo Lattes.
+
+## Livros didáticos
+
+- SILVA, L. E. *Programação Lógica com Prolog: uma abordagem interativa*.
+  Disponível em <https://luizedsilva.github.io/livro-pl/> e como e-book na
+  Amazon (KDP).
+- SILVA, L. E. *Algoritmos: uma abordagem interativa com a linguagem Simples*.
+  Disponível em <https://luizedsilva.github.io/livro-alg/>.
+- SILVA, L. E. *Teoria de Linguagens e Compiladores*. Disponível em
+  <https://luizedsilva.github.io/livro-tlc/>.
+- SILVA, L. E. *Processamento Digital de Imagens*. Disponível em
+  <https://luizedsilva.github.io/livro-pdi/>.

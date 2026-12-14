@@ -1,0 +1,156 @@
+---
+title: "Disciplinas"
+---
+
+Disciplinas que ministro no curso de Ciência da Computação da UNIFAL-MG, com
+as ementas e as videoaulas gravadas (no YouTube).
+
+## AEDs I — Programação (DCE670)
+
+**Ementa:** Constantes e variáveis; expressões aritméticas, relacionais e lógicas; comandos de entrada e saída; operações; estrutura de controle; vetores e registros; funções; arquivos; ordenação por inserção, seleção e troca; edição, compilação, execução e depuração de programas.
+
+**Livro da disciplina:** [Algoritmos](https://luizedsilva.github.io/livro-alg/)
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Videoaulas (22)
+
+::: {.aulas}
+1. [Configuração do ambiente de programação](https://youtu.be/rsG5rmQUMXc)
+2. [Configuração do ambiente de programação com Docker](https://youtu.be/KxilMyAnvio)
+3. [Apresentação](https://youtu.be/cg-hSpj4C-w)
+4. [Introdução à linguagem C](https://youtu.be/KHVHmE625H4)
+5. [Tipos e variáveis](https://youtu.be/cpgN3c2NI1w)
+6. [Entrada e saída](https://youtu.be/1pOYx7kF6gk)
+7. [Constantes e operadores](https://youtu.be/wEbPNuVlYQ0)
+8. [Expressões e operadores](https://youtu.be/csYOf1RltCI)
+9. [Comandos de seleção](https://youtu.be/GUQAxwegEQ4)
+10. [Comandos de repetição](https://youtu.be/ZEyMV9dREz8)
+11. [Vetores](https://youtu.be/HmVrzc_jtUM)
+12. [Matrizes](https://youtu.be/whqo66zQ6qM)
+13. [Strings](https://youtu.be/Z8WIlgbLiMQ)
+14. [Funções](https://youtu.be/2-V16vYZGOk)
+15. [Ponteiros](https://youtu.be/fg1VHHx9ruc)
+16. [Passagem de parâmetros](https://youtu.be/NlbPdOI2kj0)
+17. Ordenação: [parte 1](https://youtu.be/qN-O0nlmU_g), [parte 2](https://youtu.be/3ae4rHNNEUY)
+18. Estruturas em C: [parte 1](https://youtu.be/6P_QoTer4ms), [parte 2](https://youtu.be/fPSvo2U6L78)
+19. [Arquivos texto e binários](https://youtu.be/LRNUfO0epOw)
+20. [Recursividade](https://youtu.be/xqfTN-JyoiY)
+21. [O pré-processador da linguagem C](https://youtu.be/XBBhq5KebOo)
+22. [Programação em ambiente Linux](https://youtu.be/LryVpJaF1ME)
+:::
+:::
+
+## Programação Lógica (DCE672)
+
+**Ementa:** Representação do conhecimento; lógica proposicional e de primeira ordem; listas e estruturas de dados; algoritmos de busca; heurísticas; processamento de linguagens naturais e inteligência artificial.
+
+**Livro da disciplina:** [Programação Lógica com Prolog](https://luizedsilva.github.io/livro-pl/)
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Videoaulas (15)
+
+::: {.aulas}
+1. [Apresentação](https://youtu.be/Fi0Ct31uVLM)
+2. [Lógica de primeira ordem](https://youtu.be/1ffF4QwiiNc)
+3. [Lógica de cláusulas](https://youtu.be/HKmBvAZe9S8)
+4. [Exemplo com relações familiares](https://youtu.be/jt_6ITsCKQ0)
+5. [Objetos compostos e listas](https://youtu.be/z_JbVcl9Jq4)
+6. [Listas em Prolog](https://youtu.be/NPew5ImFLas)
+7. [Programação com listas](https://youtu.be/nVzHC8pouRs)
+8. [Predicados com listas](https://youtu.be/W25Y2MoIl6o)
+9. [Metapredicados e operadores](https://youtu.be/3n5yjc9-dZ4)
+10. [Problema das N-Rainhas](https://youtu.be/yGIu5a8Oodg)
+11. [Exercícios](https://youtu.be/zADuq1KwtGI)
+12. [Ordenação](https://youtu.be/cmU4DlmM2ks)
+13. [Busca em espaço de estados](https://youtu.be/OsyJECyU-VE)
+14. [Implementação da busca](https://youtu.be/xfTTJMTjqaQ)
+15. [Busca heurística e sistemas especialistas](https://youtu.be/eNLs5Y1cxxc)
+:::
+:::
+
+## Processamento de Imagens (DCE536)
+
+**Ementa:** Fundamentos de processamento de imagem: percepção visual; amostragem e quantização; imagem binária. Transformadas de imagens. Realce de imagens. Segmentação de imagens. Compressão de imagens. Representação e descrição. Morfologia matemática.
+
+**Livro da disciplina:** [Processamento Digital de Imagens](https://luizedsilva.github.io/livro-pdi/)
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Videoaulas (27)
+
+::: {.aulas}
+1. [Apresentação](https://youtu.be/Tyq2uZhAPMU)
+2. [Introdução](https://youtu.be/Q0L_3VF0SdE)
+3. [Amostragem](https://youtu.be/KvVf4tY5kCk)
+4. [Relação entre pixels](https://youtu.be/wULuCK8m1aA)
+5. [Transformação de intensidade](https://youtu.be/8DCo1oLh4T8)
+6. [Convolução](https://youtu.be/BjeNZZciXug)
+7. [Filtros](https://youtu.be/lpx9ebo9dKY)
+8. [Rotulação](https://youtu.be/tvQvxxAyMK4)
+9. [Histograma](https://youtu.be/U_9i99hZrqQ)
+10. [Exercícios](https://youtu.be/KwHatNQLNM8)
+11. [Fourier](https://youtu.be/llp4tJSt2co)
+12. [Filtragem por Fourier](https://youtu.be/3G9NqgWxANs)
+13. [Compressão](https://youtu.be/x-Y0NEKJ3H8)
+14. [Codificação JPEG](https://youtu.be/76Uc4PXo2ho)
+15. [Huffman](https://youtu.be/SEDkxQrbW-Y)
+16. [Marca d'água](https://youtu.be/AoC4aicaFXo)
+17. [Morfologia matemática (erosão e dilatação)](https://youtu.be/RO9_25di9IU)
+18. [Afinamento, reconstrução e geodesia](https://youtu.be/1yp4MsLpjFA)
+19. [Morfologia numérica](https://youtu.be/6yCzGQiv-Ms)
+20. [Imagens coloridas](https://youtu.be/f0HDeChjbVE)
+21. [Segmentação](https://youtu.be/AgyRnB2z--Q)
+22. [Watershed](https://youtu.be/D7z7WWQ06RM)
+23. [Representação](https://youtu.be/jDEKATKnFVo)
+24. [Descrição de regiões](https://youtu.be/cJE06a9fiCM)
+25. [OpenCV e Pillow](https://youtu.be/kkQyI12OHP4)
+26. [K-means](https://youtu.be/v-xhFacAK9E)
+27. [Interpretação (CNN)](https://youtu.be/4zm_hh63ouE)
+:::
+:::
+
+## Teoria de Linguagens e Compiladores (DCE674)
+
+**Ementa:** Linguagens regulares; autômatos finitos; linguagens livres de contexto; autômatos com pilha; máquinas de Turing; o problema da parada; hierarquia das classes de linguagem; linguagens e tradutores; compiladores e interpretadores; estrutura de compilador; análise léxica; análise sintática; representação intermediária; análise semântica; geração e otimização de código; interpretadores; desenvolvimento de compiladores.
+
+**Livro da disciplina:** [Teoria de Linguagens e Compiladores](https://luizedsilva.github.io/livro-tlc/)
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Videoaulas (34)
+
+::: {.aulas}
+1. [Apresentação](https://youtu.be/YDZqeRLbgic)
+2. [Introdução: conjuntos e sequências](https://youtu.be/7JrFHkH1sv0)
+3. [Introdução: prova de teoremas](https://youtu.be/zctsECuJz7g)
+4. [Introdução à compilação](https://youtu.be/0zRTUnpzCn4)
+5. [Linguagens regulares](https://youtu.be/CqMbdAl743g)
+6. [Autômatos finitos](https://youtu.be/8rqrRB4Wi6Q)
+7. [Autômatos finitos não determinísticos](https://youtu.be/J_wSPlDOerI)
+8. [Expressões regulares](https://youtu.be/vWmOQ0ckx4s)
+9. [Conversão de ER para AFD](https://youtu.be/h9TDWyc9o8Y)
+10. [Lema do bombeamento](https://youtu.be/DNrpwfcCoLw)
+11. [Flex — gerador do analisador léxico](https://youtu.be/F9mkLoQjGrM)
+12. [Analisador léxico da linguagem Simples](https://youtu.be/Lbjgp5KdXkQ)
+13. [Linguagens livres de contexto](https://youtu.be/vrqHlF5lhzU)
+14. [Gramática livre de contexto](https://youtu.be/aDgCl2oV0JU)
+15. [Autômato de pilha](https://youtu.be/8938WVUCUp8)
+16. [Equivalência GLC–AP](https://youtu.be/tsImPTwZD10)
+17. [Gramática LL](https://youtu.be/H0GrD96NXqU)
+18. [Gramática LR](https://youtu.be/DrOhs2SnOU0)
+19. [Construção da tabela LR](https://youtu.be/d2yVgSIQ5lk)
+20. [GLR e Bison](https://youtu.be/OP121f9DQv8)
+21. [Calculadora de expressões](https://youtu.be/UZhMYUaqgJ8)
+22. [Analisador sintático da linguagem Simples](https://youtu.be/VSytpxDRodY)
+23. [Máquina de Turing](https://youtu.be/XWTioRJLDP4)
+24. [Máquina Virtual Simples](https://youtu.be/f4k2lHBNP1Y)
+25. [Traduções para a MVS](https://youtu.be/wPcPh2B4QAA)
+26. [Analisador semântico da linguagem Simples](https://youtu.be/_Y6Ycd_ta5w)
+27. [Variações da máquina de Turing](https://youtu.be/hxKfYhnxRoE)
+28. [Geração de código para a linguagem Simples](https://youtu.be/47tkIG6-Lxg)
+29. [Decidibilidade](https://youtu.be/DSMvHC15ebs)
+30. [Verificação de tipos](https://youtu.be/Ga5Qa6iIDao)
+31. [Ambiente de execução](https://youtu.be/yQ9WLsuFWP4)
+32. [Extensões da MVS para rotinas](https://youtu.be/Yuyd8oDRHWY)
+33. Traduções para a MVS (rotinas): [parte 1](https://youtu.be/XpnRL66_CKE), [parte 2](https://youtu.be/8Vm19G8J-L0)
+34. [Árvore sintática](https://youtu.be/ihcigh_rHxs)
+:::
+:::

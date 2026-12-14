@@ -1,0 +1,40 @@
+---
+title: "Luiz Eduardo da Silva"
+subtitle: "Professor Associado — Departamento de Ciência da Computação, UNIFAL-MG"
+---
+
+Sou professor do Departamento de Ciência da Computação do Instituto de
+Ciências Exatas da Universidade Federal de Alfenas (UNIFAL-MG). Trabalho com
+**Processamento Digital de Imagens**, **Inteligência Artificial** e **Teoria de
+Linguagens e Compiladores**, e tenho me dedicado a escrever livros didáticos
+interativos, com exemplos que rodam direto no navegador.
+
+## Formação
+
+- **Doutorado** em Ciências em Engenharia Elétrica — Universidade Federal de Itajubá (UNIFEI)
+- **Mestrado** em Ciência da Computação — Universidade Estadual de Campinas (UNICAMP)
+- **Bacharelado** em Ciência da Computação — Universidade Federal de São Carlos (UFSCar)
+
+## Interesses de pesquisa
+
+- Processamento digital de imagens e morfologia matemática
+- Inteligência artificial e programação lógica
+- Teoria de linguagens, compiladores e máquinas virtuais didáticas
+- Ferramentas para o ensino de computação
+
+## Destaques
+
+- [Livros didáticos](livros.qmd) abertos e interativos: Algoritmos, Programação
+  Lógica com Prolog, Teoria de Linguagens e Compiladores e Processamento
+  Digital de Imagens.
+- [Disciplinas](disciplinas.qmd) com ementas e videoaulas.
+- [Projetos](projetos.qmd): jswi, simuladores de TLC, Tales Ludos e outros.
+
+## Contato
+
+Departamento de Ciência da Computação — Instituto de Ciências Exatas\
+Universidade Federal de Alfenas — Unidade Educacional Santa Clara\
+Av. Jovino Fernandes Sales, 2600 — Bairro Santa Clara — Alfenas/MG\
+CEP 37133-840
+
+GitHub: [luizedsilva](https://github.com/luizedsilva)

@@ -1,0 +1,60 @@
+---
+title: "Livros"
+---
+
+Livros didáticos abertos, escritos com [Quarto](https://quarto.org) e
+publicados no GitHub Pages. Vários deles trazem exemplos executáveis no
+próprio navegador.
+
+## Programação Lógica com Prolog: uma abordagem interativa
+
+::: {.destaque}
+![](imagens/capa-prolog.jpg){fig-alt="Capa do livro Programação Lógica com Prolog: uma abordagem interativa"}
+
+::: {}
+Introdução à programação lógica com Prolog: lógica de primeira ordem,
+cláusulas, listas, busca em espaço de estados, heurísticas e sistemas
+especialistas. Os exemplos podem ser executados e alterados direto na página.
+
+Também publicado como e-book na Amazon (KDP).
+
+[Ler o livro on-line](https://luizedsilva.github.io/livro-pl/){.btn .btn-primary}
+[Código-fonte](https://github.com/luizedsilva/livro-pl){.btn .btn-outline-secondary}
+:::
+:::
+
+## Outros livros
+
+::: {.cartoes}
+
+::: {.cartao}
+### Algoritmos
+
+Uma abordagem interativa com a linguagem Simples: os programas são
+compilados e executados no navegador pelo [jswi](https://luizedsilva.github.io/jswi/).
+
+[Ler o livro](https://luizedsilva.github.io/livro-alg/) ·
+[Código-fonte](https://github.com/luizedsilva/livro-alg)
+:::
+
+::: {.cartao}
+### Teoria de Linguagens e Compiladores
+
+Linguagens formais, autômatos, gramáticas e a construção de um compilador
+para a linguagem Simples, com simuladores embutidos.
+
+[Ler o livro](https://luizedsilva.github.io/livro-tlc/) ·
+[Código-fonte](https://github.com/luizedsilva/livro-tlc)
+:::
+
+::: {.cartao}
+### Processamento Digital de Imagens
+
+Fundamentos, filtragem, transformada de Fourier, compressão, morfologia
+matemática, segmentação e descrição de regiões.
+
+[Ler o livro](https://luizedsilva.github.io/livro-pdi/) ·
+[Código-fonte](https://github.com/luizedsilva/livro-pdi)
+:::
+
+:::

@@ -1,0 +1,27 @@
+---
+title: "Interesses"
+---
+
+## Música
+
+Sou um eterno aprendiz do clarinete, um instrumento de sopro muito versátil,
+mas também muito difícil.
+
+### Trio de clarinetes — Beethoven
+
+Apresentação do Conservatório Municipal de Alfenas, com o Prof. Guilherme e o
+colega Leandro.
+
+{{< video https://www.youtube.com/embed/WE9OCfPzSn0 title="Trio de clarinetes — Beethoven" >}}
+
+### Marcha Nupcial (Mendelssohn)
+
+Participação no projeto Camerata da UNIFAL-MG, com arranjo feito por mim.
+
+{{< video https://www.youtube.com/embed/XH9z_6Ju-Uc title="Marcha Nupcial — Mendelssohn" >}}
+
+### Carinhoso
+
+A gravação de um chorinho que eu adoro.
+
+{{< video https://www.youtube.com/embed/HDeF4qyWbRQ title="Carinhoso" >}}

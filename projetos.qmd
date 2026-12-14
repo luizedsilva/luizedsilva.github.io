@@ -1,0 +1,71 @@
+---
+title: "Projetos"
+---
+
+## Ferramentas para o ensino
+
+::: {.cartoes}
+
+::: {.cartao}
+### jswi
+
+*jsimples web interpreter*: compilador da linguagem Simples e Máquina Virtual
+Simples (MVS) rodando no navegador, que pode ser embutido em páginas HTML e
+em livros Quarto.
+
+[Abrir](https://luizedsilva.github.io/jswi/) ·
+[Código-fonte](https://github.com/luizedsilva/jswi)
+:::
+
+::: {.cartao}
+### simtlc
+
+Simuladores de Teoria de Linguagens e Compiladores no navegador (autômatos,
+gramáticas e analisadores), usados no livro de TLC.
+
+[Abrir](https://luizedsilva.github.io/simtlc/) ·
+[Código-fonte](https://github.com/luizedsilva/simtlc)
+:::
+
+::: {.cartao}
+### Tales Ludos
+
+Ferramenta de autoria de jogos educacionais baseados em cenários, com
+personagens, cenas e desafios definidos por formulários simples. Pensada para
+professores e estudantes com pouca fluência tecnológica; os jogos podem ser
+exportados em SCORM, HTML5 e JavaScript.
+
+[Versão no navegador](https://luizedsilva.github.io/talesludos-react/) ·
+[Código-fonte](https://github.com/luizedsilva/talesludos-react)
+:::
+
+:::
+
+## Projetos de extensão e pesquisa
+
+### Laboratório Virtual para o Ensino de Música
+
+Transforma TV Boxes reaproveitadas, em parceria com a Receita Federal, em
+laboratórios virtuais para o ensino de música, com software livre (Linux
+Armbian e MuseScore), videoaulas (em parceria com o projeto SABRA) e
+exercícios de teoria musical e edição de partituras.
+
+- **Social:** inclusão e desenvolvimento cognitivo, emocional e artístico.
+- **Sustentabilidade:** reaproveita equipamentos e reduz o lixo eletrônico.
+- **Trabalho em rede:** parcerias com outras instituições para ampliar e
+  validar a iniciativa.
+- **Fácil de implantar:** depois de instalar o Linux e o MuseScore nas TV
+  Boxes, o processo pode ser replicado facilmente.
+
+### SisAPEC
+
+Sistema de Documentação Eletrônica de Avaliação e Evolução de Pacientes,
+desenvolvido por docentes da Escola de Enfermagem e da Ciência da Computação da
+UNIFAL-MG. Apoia enfermeiros e estudantes no registro estruturado de
+Diagnósticos, Resultados e Intervenções de Enfermagem.
+
+## Outros repositórios
+
+Mais projetos — processamento de imagens em C e Java, colônia de formigas para
+o caixeiro-viajante, conversão de expressões regulares em autômatos — estão no
+[GitHub](https://github.com/luizedsilva?tab=repositories).

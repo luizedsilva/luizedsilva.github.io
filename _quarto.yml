@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: pt-BR
+
+website:
+  title: "Prof. Luiz Eduardo"
+  site-url: "https://luizedsilva.github.io/"
+  description: "Página pessoal do Prof. Luiz Eduardo da Silva, do Departamento de Ciência da Computação da UNIFAL-MG."
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: livros.qmd
+        text: Livros
+      - href: disciplinas.qmd
+        text: Disciplinas
+      - href: projetos.qmd
+        text: Projetos
+      - href: publicacoes.qmd
+        text: Publicações
+      - href: interesses.qmd
+        text: Interesses
+    right:
+      - icon: github
+        href: https://github.com/luizedsilva
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Luiz Eduardo da Silva"
+    right: "Feito com [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: false
