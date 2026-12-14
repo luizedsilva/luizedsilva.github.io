@@ -16,9 +16,10 @@ Introdução à programação lógica com Prolog: lógica de primeira ordem,
 cláusulas, listas, busca em espaço de estados, heurísticas e sistemas
 especialistas. Os exemplos podem ser executados e alterados direto na página.
 
-Também publicado como e-book na Amazon (KDP).
+Também publicado como [e-book na Amazon](https://www.amazon.com.br/dp/B0HVYQZBDM).
 
 [Ler o livro on-line](https://luizedsilva.github.io/livro-pl/){.btn .btn-primary}
+[E-book na Amazon](https://www.amazon.com.br/dp/B0HVYQZBDM){.btn .btn-outline-primary}
 [Código-fonte](https://github.com/luizedsilva/livro-pl){.btn .btn-outline-secondary}
 :::
 :::
