@@ -39,4 +39,5 @@ CEP 37133-840
 
 E-mail profissional: <luiz.silva@unifal-mg.edu.br>\
 E-mail pessoal: <luizedsilva@gmail.com>\
-GitHub: [luizedsilva](https://github.com/luizedsilva)
+GitHub: [luizedsilva](https://github.com/luizedsilva)\
+Currículo Lattes: <https://busca-cv-lattes.cnpq.br/curriculo/5459510407019521>
