@@ -21,6 +21,8 @@ website:
         text: Projetos
       - href: publicacoes.qmd
         text: Publicações
+      - href: agenda.qmd
+        text: Agenda
       - href: interesses.qmd
         text: Interesses
     right:

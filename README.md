@@ -15,6 +15,7 @@ a mesma ferramenta usada nos livros didáticos.
 | `disciplinas.qmd` | Disciplinas, ementas e videoaulas |
 | `projetos.qmd` | jswi, simtlc, Tales Ludos e projetos de extensão |
 | `publicacoes.qmd` | Publicações |
+| `agenda.qmd` | Agenda (Google Agenda incorporado) |
 | `interesses.qmd` | Música (vídeos do YouTube) |
 | `styles.css` | Estilos dos cartões e listas |
 | `imagens/` | Imagens usadas nas páginas |

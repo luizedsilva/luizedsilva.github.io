@@ -1,0 +1,11 @@
+---
+title: "Agenda"
+---
+
+Meus compromissos da semana, sincronizados com o Google Agenda.
+
+::: {.agenda}
+<iframe src="https://calendar.google.com/calendar/embed?src=luiz.silva%40unifal-mg.edu.br&ctz=America%2FSao_Paulo&mode=WEEK&hl=pt_BR&showPrint=0&showTz=1&showCalendars=0" title="Agenda do Prof. Luiz Eduardo" loading="lazy"></iframe>
+:::
+
+Se a agenda não aparecer, abra-a [diretamente no Google Agenda](https://calendar.google.com/calendar/embed?src=luiz.silva%40unifal-mg.edu.br&ctz=America%2FSao_Paulo&mode=WEEK&hl=pt_BR).
